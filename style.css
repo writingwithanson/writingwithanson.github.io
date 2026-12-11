@@ -41,7 +41,6 @@ a:hover{background:#ffe600;text-decoration:none}
   font-size:clamp(2.9rem,9vw,5.8rem);
   line-height:.88;
   letter-spacing:-.05em;
-  text-transform:lowercase;
   margin:0;
 }
 .masthead .name a{text-decoration:none}

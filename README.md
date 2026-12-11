@@ -1,4 +1,4 @@
-# writing with anson!!
+# Anson's Blog
 
 A punk-zine style personal publication of writings and opinions, hosted free on GitHub Pages at https://writingwithanson.github.io
 
