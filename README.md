@@ -1,8 +1,8 @@
-# The Writing with Anson
+# writing with anson!!
 
-A personal newspaper of writings and opinions, hosted free on GitHub Pages at https://writingwithanson.github.io
+A punk-zine style personal publication of writings and opinions, hosted free on GitHub Pages at https://writingwithanson.github.io
 
-## Adding an article
+## Adding a piece
 
 1. Copy `posts/welcome.html` to a new file in `posts/`.
 2. Change the headline, standfirst, byline, date, and text.
