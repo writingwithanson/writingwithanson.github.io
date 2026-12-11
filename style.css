@@ -123,3 +123,11 @@ body{background:#1d1d1d radial-gradient(#444 1px,transparent 1.4px);background-s
   .sheet{box-shadow:none;transform:none;border:0}
   nav,.burst{display:none}
 }
+
+.sections-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0}
+.sections-grid .card:nth-child(2){background:#fff}
+.sections-grid .card:nth-child(4){background:#ffe600}
+.empty{border:3px dashed #111;background:#fff;padding:22px;margin:26px 0;transform:rotate(-.5deg)}
+.empty h2{font-size:2rem;text-transform:uppercase;margin:8px 0}
+.section-nav a{margin-right:14px}
+@media(max-width:720px){.sections-grid{grid-template-columns:1fr}}
