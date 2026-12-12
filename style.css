@@ -155,3 +155,6 @@ nav a{text-decoration-thickness:2px}
 .body{font-size:1.1rem;line-height:1.82}
 footer{border-top:2px solid #151515;letter-spacing:.1em}
 @media(max-width:720px){body{padding:14px 8px 36px}.sheet{padding:26px 20px 34px}.lead{padding:20px}}
+
+.intro-text{font-family:"Courier New",Courier,monospace;font-size:1rem;line-height:1.6;margin:22px 0}
+.intro-text p{margin:0}
